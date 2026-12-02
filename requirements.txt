@@ -1,0 +1,9 @@
+# Direct dependencies only. Install into a Python 3.11 env:
+#   pip install -r requirements.txt
+#
+# NOTE: install opencv-python OR opencv-contrib-python, never both —
+# they ship the same `cv2` module and silently overwrite each other.
+# Nothing here needs contrib, so plain opencv-python is correct.
+
+mediapipe==0.10.33
+opencv-python==4.13.0.92
